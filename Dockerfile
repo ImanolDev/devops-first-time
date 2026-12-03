@@ -1,7 +1,9 @@
-FROM python:3.11-slim
+FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY . .
+COPY app.py .
 
-CMD ["python", "app.py"]
+EXPOSE 8000
+
+CMD ["python3", "app.py"]
